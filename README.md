@@ -8,21 +8,18 @@ before each bill is due.
 
 ![The landing page: the light rein, the headline and the Início screen rising from the bottom edge](assets/og.jpg)
 
-The screens on the page come from version 4.0, on the App Store since November 13, 2026, and they show
-demo data.
+The screens on the page come from the app on the App Store, and they show demo data.
 
 ## Pages
 
 | Page | What it is |
 |---|---|
-| [`index.html`](index.html) | Landing page with the screens of the new version |
+| [`index.html`](index.html) | Landing page with the app's screens |
 | [`privacidade.html`](privacidade.html) | Privacy policy (LGPD), linked from the App Store listing and from inside the app |
 | [`excluir-conta.html`](excluir-conta.html) | How to delete the account with or without the app (Google Play requires this page) |
 | [`suporte.html`](suporte.html) | FAQ and contact |
 
-These URLs are in the App Store listing and hard-coded in the app. The site moved here when the
-repository was renamed, and since GitHub Pages does not redirect a renamed project site, a small
-repository at the old address sent every page here until version 4 replaced version 3 in the store.
+These URLs are in the App Store listing and hard-coded in the app.
 
 ## How it's built
 
@@ -74,11 +71,8 @@ Site público da **Rédea**, app de finanças pessoais para quem quer sair das d
 para gastar hoje, acompanha cada parcela até a última e avisa antes de cada conta vencer. No ar em
 https://marcoswillianr.github.io/redea-app/.
 
-- As telas da página são da versão 4.0, na App Store desde 13/11/2026, com dados de demonstração.
-- `privacidade.html`, `excluir-conta.html` e `suporte.html` estão na ficha da App Store e no app. O
-  site veio para este endereço quando o repositório foi renomeado e, como o GitHub Pages não
-  redireciona, um repositório no endereço antigo mandou cada página para cá até a versão 4 tomar o
-  lugar da 3 na loja.
+- As telas da página são do app na App Store, com dados de demonstração.
+- `privacidade.html`, `excluir-conta.html` e `suporte.html` estão na ficha da App Store e no app.
 - HTML e CSS puros, sem framework nem JavaScript, e sem chamar nenhum outro endereço: a DM Sans é
   servida daqui, não há analytics, e a CSP de cada página faz o navegador garantir isso.
 - A rédea de luz do topo é o desenho do próprio app (o componente `ReinGlow`) adaptado para SVG.
