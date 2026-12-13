@@ -38,7 +38,7 @@
 <main>
   <a class="logo" href="./index.html"><div class="mark"><img src="./redea-icon.svg" alt="" width="40" height="40"></div><strong>Rédea</strong></a>
   <h1>Política de Privacidade</h1>
-  <p class="updated">Última atualização: 9 de dezembro de 2026</p>
+  <p class="updated">Última atualização: 13 de dezembro de 2026</p>
 
   <div class="card">Resumo: o que você registra na Rédea fica guardado na sua conta, em
   servidores no Brasil, para você trocar de celular sem perder nada. Seus
@@ -68,18 +68,23 @@
     <li>Renda declarada, como você recebe e o dia do pagamento.</li>
     <li>Lançamentos: valor, descrição, data, mês do orçamento, categoria e conta e, no pagamento da fatura de um cartão, o cartão cuja fatura ele paga.</li>
     <li>Investimentos: nome, a conta ou o banco onde estão, o tipo (renda fixa, ações, fundos
-    imobiliários, previdência, exterior e dólar ou outros) e se foram encerrados. O tipo é guardado
-    quando você cria o investimento (vem marcado o tipo que o nome sugere, e você pode trocar),
-    quando você escolhe um tipo ao editar e quando confere os tipos. Nos investimentos ainda sem tipo
-    guardado, a Rédea sugere um pelo nome ao mostrá-los, e essa sugestão não é guardada: na
-    exportação, o tipo deles vem vazio. Os investimentos não se apagam um a um: encerrados, ficam
+    imobiliários, previdência, exterior e dólar ou outros), se o valor é acompanhado em dólar e se
+    foram encerrados. O tipo é guardado quando você cria o investimento (vem marcado o tipo que o
+    nome sugere, e você pode trocar), quando você escolhe um tipo ou usa o “Guardar em dólar” ao
+    editar e quando confere os tipos. Nos investimentos ainda sem tipo guardado, a Rédea sugere um
+    pelo nome ao mostrá-los, e essa sugestão não é guardada: na exportação, o tipo deles vem vazio.
+    Os investimentos não se apagam um a um: encerrados, ficam
     até você excluir a conta. Num lançamento, guardamos também se ele é aplicação, resgate ou
-    rendimento e, quando houver, de qual investimento.</li>
+    rendimento e, quando houver, de qual investimento. Na aplicação e no resgate de um investimento
+    em dólar, guardamos também quantos dólares entraram ou saíram.</li>
     <li>Contas e cartões: nome, banco, cor e os dias de fechamento e de vencimento.</li>
     <li>O valor de cada investimento e o saldo de cada conta, nas datas em que você informa ou
     atualiza: à mão, pelo extrato (veja abaixo) ou, quem escolhe acompanhar o patrimônio, ao
     começar a usar o app, com o saldo dos bancos que você escolher e informar. Cada valor guarda
-    o dia a que se refere e o dia em que foi informado.</li>
+    o dia a que se refere e o dia em que foi informado. No investimento em dólar, o valor é guardado
+    em dólares, junto com o valor em reais pelo câmbio daquele dia ou, sem câmbio no dia, pelo do
+    último dia útil antes dele. Os valores informados antes de o investimento passar a dólar
+    continuam só em reais.</li>
     <li>Compromissos: parcelamentos, financiamentos e contas recorrentes, com valores,
     parcelas, juros, pausas e pagamentos.</li>
     <li>Categorias, limites e o planejamento de cada mês.</li>
@@ -215,6 +220,8 @@
     <li>Autoridades públicas, só quando a lei ou uma ordem judicial obrigar.</li>
   </ul>
   <p>Fora esses casos e o reconhecimento de fala (acima), ninguém mais recebe seus dados.</p>
+  <p>O câmbio do dólar vem do Banco Central do Brasil, que não recebe nada seu: o servidor da Rédea
+  consulta o serviço de dados abertos dele só com as datas e guarda o mesmo câmbio para todos.</p>
 
   <h2 id="seguranca">Onde ficam e como protegemos</h2>
   <p>Os dados da sua conta ficam em servidores no Brasil, na região de São Paulo. A exceção são
@@ -254,7 +261,7 @@
     de um investimento encerrado, só depois de reativá-lo). Escreva para nós para corrigir ou
     apagar um valor antigo sem mexer nos mais novos, um saldo negativo, o saldo de uma conta
     encerrada ou, no Android, qualquer valor ou saldo. O mesmo vale para corrigir nome ou
-    e-mail.</li>
+    e-mail e para voltar para reais um investimento acompanhado em dólar.</li>
     <li><strong>Excluir a conta e todos os dados:</strong> no app, em Ajustes → “Excluir
     conta”. É imediato e definitivo. Sem o app, veja
     <a href="./excluir-conta.html">como pedir a exclusão</a>.</li>
